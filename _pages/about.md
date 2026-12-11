@@ -55,7 +55,7 @@ Thus, since I left my home country of 🇲🇦 at 18 years old in 2020, I work o
 **2022-2023**
 
 - 🇨🇭 @ETH First Machine Learning (ML) [Summer School](https://www.bumblekite.com/summer-school-23)
-- 🇦🇪 @Cycled Technologies AS: AI Engineer Intern
+- 🇦🇪 @[Cycled Technologies AS](https://cycled.no/): AI Engineer Intern
 - 🇺🇸 First Datathon in NYC organized by the [SCCM](https://www.sccm.org/) (Society of Critical Care Medicine) ([datathon code](https://github.com/SCCMdatathon2023/team_02/blob/main/src/post_datathon/Final_Methods.ipynb))
 
 **2023-2024**
@@ -79,7 +79,7 @@ _Clarification: People are generally more familiar with hackathons, but datathon
 My unique New York University Abu Dhabi (2020-2024) Bachelor education also allowed me to:
 
 - 🇨🇿 Take a course at [NYU Prague](https://www.nyu.edu/prague.html?challenge=d06e90d7-4d8f-4b88-9d8c-10b73beb60f1).
-- 🇸🇬 Take the course "Care Across Borders" led by the amazing [Prof. Anju Mary Paul](https://nyuad.nyu.edu/en/academics/divisions/social-science/faculty/anju-mary-paul.html)
+- 🇸🇬 Take the course "Care Across Borders" led by the amazing [Prof. Anju Mary Paul](https://nyuad.nyu.edu/en/academics/divisions/social-science/faculty/anju-mary-paul.html).
 - 🇺🇸 Study Away at the [NYU New York Tandon School of Engineering](https://engineering.nyu.edu/).
 
 ### Where do I see myself in 5 years?
